@@ -82,11 +82,11 @@ $current_page = basename($_SERVER['PHP_SELF']);
                 <a href="admissions.php" class="nav-link <?php echo $current_page == 'admissions.php' ? 'active' : ''; ?>">Admission</a>
                 <a href="gallery.php" class="nav-link <?php echo $current_page == 'gallery.php' ? 'active' : ''; ?>">Gallery</a>
                 <a href="contact.php" class="nav-link <?php echo $current_page == 'contact.php' ? 'active' : ''; ?>">Contact</a>
-                <a href="https://portal.logicatschool.com/login.php" target="_blank" class="bg-secondary text-primary px-8 py-3 rounded-full font-black hover:bg-white hover:text-primary transition-all shadow-xl text-base uppercase tracking-wider">E-Portal</a>
+                <a href="/" target="_blank" class="bg-secondary text-primary px-8 py-3 rounded-full font-black hover:bg-white hover:text-primary transition-all shadow-xl text-base uppercase tracking-wider">E-Portal</a>
             </nav>
 
             <div class="lg:hidden flex items-center space-x-4">
-                <a href="https://portal.logicatschool.com/login.php" target="_blank" class="bg-secondary text-primary px-4 py-1.5 rounded-full font-bold text-sm">E-Portal</a>
+                <a href="/" target="_blank" class="bg-secondary text-primary px-4 py-1.5 rounded-full font-bold text-sm">E-Portal</a>
                 <button id="mobile-menu-btn" class="text-white focus:outline-none p-2">
                     <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
                 </button>
